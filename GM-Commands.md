@@ -9,7 +9,7 @@ The channel can be unlocked at any time with `#unsecure`
 Also, at the moment the comma separation parser does not account for whitespace, each arg should be split by "," and NOT ", " <- the space will be included in the next arg, which may or may not fail when coerced into a type. 
 Note: some commands are wrapped in debug as they are never meant to be run on a live server.  
 
-Here is a list of commands, their arguments and brief descriptions of their function and purpose:  
+Here is a list of (non-debug) commands, their arguments and brief descriptions of their function and purpose:  
 `#shutdown,message(string),minutes(int)` - Shutsdown the server, displays the content of `message` in a client-popup, and will shut the server down in `minutes`  
 `#shutdowncancel` - cancels any pending shutdown  
 `#jumpto,zoneid(int),x(int),y(int)` - jump a zone at an x, y  
