@@ -3,6 +3,7 @@ One thing introduced as a new feature on the OPP server is GM commands that can 
 They work as follows:  
  - Your account must be Tool Admin (accLevel=14)  
  - You (should) create a new channel and type `#secure`  
+
 At this point the channel type will be changed, people will not be able to see it or join, and you may now emit further GM commands in this channel.  
 The channel can be unlocked at any time with `#unsecure`  
 Also, at the moment the comma separation parser does not account for whitespace, each arg should be split by `,` and NOT `, ` <- the space will be included in the next arg, which may or may not fail when coerced into a type. 
