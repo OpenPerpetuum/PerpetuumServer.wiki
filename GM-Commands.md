@@ -6,7 +6,7 @@ They work as follows:
 
 At this point the channel type will be changed, people will not be able to see it or join, and you may now emit further GM commands in this channel.  
 The channel can be unlocked at any time with `#unsecure`  
-Also, at the moment the comma separation parser does not account for whitespace, each arg should be split by "`,`" and NOT "`, `" <- the space will be included in the next arg, which may or may not fail when coerced into a type. 
+Also, at the moment the comma separation parser does not account for whitespace, each arg should be split by "," and NOT ", " <- the space will be included in the next arg, which may or may not fail when coerced into a type. 
 Note: some commands are wrapped in debug as they are never meant to be run on a live server.  
 
 Here is a list of commands, their arguments and brief descriptions of their function and purpose:  
