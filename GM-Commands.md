@@ -26,5 +26,5 @@ Here is a list of (non-debug) commands, their arguments and brief descriptions o
 `#renamecorp,currentCorpName(string),desiredCorpName(string),desiredCorpNick(string)` - looks up a corp by name (exact match) and changes the name and nick (max 5 characters) to the provided strings  
 `#unlockallep,accountID(int)` - unlocks EP (from locked ep, which occurs by deleting a char)  
 `#epbonusset,bonus(int),hours(int)` - Starts an ep bonus event  
-`#listrelics,zoneid(int/optional)` - list relics on current zone, or provided zone by id
+`#listrelics,zoneid(int/optional)` - list relics on current zone, or provided zone by id  
 `#savelayers,zoneid(int/optional)` - save layers for all zones, or specified zone
