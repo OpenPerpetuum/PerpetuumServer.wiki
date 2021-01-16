@@ -28,3 +28,5 @@ Here is a list of (non-debug) commands, their arguments and brief descriptions o
 `#epbonusset,bonus(int),hours(int)` - Starts an ep bonus event  
 `#listrelics,zoneid(int/optional)` - list relics on current zone, or provided zone by id  
 `#savelayers,zoneid(int/optional)` - save layers for all zones, or specified zone
+`#zonelocklayers,zoneid(int/optional)` - lock layers from admin editing for current or specified zone
+`#zoneunlocklayers,zoneid(int/optional)` - unlock layers from admin editing for current or specified zone
