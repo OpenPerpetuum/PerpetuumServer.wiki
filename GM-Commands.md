@@ -1,4 +1,4 @@
-Relevant module: https://github.com/OpenPerpetuum/PerpetuumServer/blob/Development/src/Perpetuum/Services/Channels/GameAdminCommands.cs  
+Relevant module: https://github.com/OpenPerpetuum/PerpetuumServer/blob/Development/src/Perpetuum/Services/Channels/ChatCommands/AdminCommandHandlers.cs
 One thing introduced as a new feature on the OPP server is GM commands that can be handled via a chat.
 They work as follows:  
  - Your account must be Tool Admin (accLevel=14)  
