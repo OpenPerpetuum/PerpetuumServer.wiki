@@ -17,7 +17,7 @@ Here is a list of (non-debug) commands, their arguments and brief descriptions o
 `#getlockedtileproperties` - uses your Primary Lock to report tile properties  
 `#setvisibility,state(bool)` - set yourself visible, state=true/false  
 `#zonedrawstatmap,type(int)` - draws a map of current zone stats of some type (Note: this is a taxing request! Will generate png serverside)  
-`#listallplayersinzone,zoneid(int)` - list players on zone  
+`#listallplayersinzone,zoneid(int)` - list players on zone, their account and character IDs, access level and position  
 `#countofplayers` - counts of players by all zones  
 `#addtochannel,characterID(int)` - adds a player to a secured channel  
 `#removefromchannel,characterID(int)` - removes a player to a secured channel  
